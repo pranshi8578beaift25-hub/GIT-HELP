@@ -8,8 +8,8 @@ const links = [
   { to: "/commands", label: "Commands" },
   { to: "/playground", label: "Playground" },
   { to: "/troubleshooter", label: "Troubleshooter" },
-  { to: "/quiz", label: "Quiz" },
   { to: "/dashboard", label: "Dashboard" },
+  { to: "/gitquest", label: "GitQuest" },
 ];
 
 export const Navbar = () => {

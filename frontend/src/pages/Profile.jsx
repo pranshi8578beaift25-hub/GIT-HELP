@@ -5,7 +5,8 @@ import { useTheme } from "@/context/ThemeContext";
 import { usePreferences } from "@/context/PreferencesContext";
 import { selectLevel, selectProgress, setLevel, resetProgress } from "@/features/learning/learningSlice";
 import { selectBookmarks } from "@/features/bookmarks/bookmarksSlice";
-import { LEVEL_LIST } from "@/data/quizQuestions";
+
+const LEVEL_LIST = ["beginner", "intermediate", "advanced"];
 
 export default function Profile() {
   const dispatch = useDispatch();
@@ -21,7 +22,7 @@ export default function Profile() {
         <p>This is a local demo profile. There is no account or sign-in, and nothing leaves your browser.</p></div>
       <div className="panel form-grid">
         <div><label htmlFor="name" className="field-label">Display name</label>
-          <input id="name" className="field-input" maxLength={30} value={displayName} onChange={(e) => setDisplayName(e.target.value)} placeholder="e.g. Anshika" /></div>
+          <input id="name" className="field-input" maxLength={30} value={displayName} onChange={(e) => setDisplayName(e.target.value)} placeholder="e.g. Pranshi" /></div>
         <div><label htmlFor="level" className="field-label">Learning level</label>
           <select id="level" className="field-input" value={level} onChange={(e) => dispatch(setLevel(e.target.value))}>
             {LEVEL_LIST.map((l) => <option key={l} value={l}>{l}</option>)}</select></div>

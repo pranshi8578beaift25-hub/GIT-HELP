@@ -9,13 +9,13 @@ import Dashboard from "@/pages/Dashboard";
 import CommandExplorer from "@/pages/CommandExplorer";
 import Playground from "@/pages/Playground";
 import Troubleshooter from "@/pages/Troubleshooter";
-import Quiz from "@/pages/Quiz";
 import Bookmarks from "@/pages/Bookmarks";
 import Profile from "@/pages/Profile";
 import Feedback from "@/pages/Feedback";
 import ErrorFinder from "@/pages/ErrorFinder";
 import Chatbot from "@/pages/Chatbot";
 import CheatSheet from "@/pages/CheatSheet";
+import GitQuest from "@/pages/GitQuest";
 import NotFound from "@/pages/NotFound";
 
 function App() {
@@ -32,7 +32,9 @@ function App() {
               <Route path="commands" element={<CommandExplorer />} />
               <Route path="playground" element={<Playground />} />
               <Route path="troubleshooter" element={<Troubleshooter />} />
-              <Route path="quiz" element={<Quiz />} />
+              <Route path="gitquest" element={<GitQuest />} />
+              <Route path="gitquest/:gameId" element={<GitQuest />} />
+              <Route path="gitquest/:gameId/:levelId" element={<GitQuest />} />
               <Route path="bookmarks" element={<Bookmarks />} />
               <Route path="profile" element={<Profile />} />
               <Route path="feedback" element={<Feedback />} />
